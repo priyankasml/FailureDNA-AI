@@ -10,4 +10,4 @@ The system also attempts to reproduce supported failures in isolated environment
 
 A centralized dashboard allows engineers to monitor application health, investigate incidents, review suggested solutions and approve changes.
 
-The primary objective is to reduce debugging effort, improve software reliability and transform previous software failures into reusable engineering knowledge.
+The primary objective is to reduce debugging effort, improve software reliability and transform previous software failures into reusable engineering knowledge.<img width="510" height="282" alt="image" src="https://github.com/user-attachments/assets/234d8733-4d90-418c-a75d-3be7848b6274" />
