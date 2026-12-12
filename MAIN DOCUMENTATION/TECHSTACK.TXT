@@ -1,0 +1,26 @@
+6. Complete technology stack
+Manam unnecessary ga 50 technologies use cheyyakudadhu. Prati technology enduku use chesthunnamo manaki teliyali.
+Technology	Why we need it
+Java	Develop enterprise applications
+Spring Boot	Build backend services
+Python	Develop AI and investigation engine
+FastAPI	Expose AI services through APIs
+HTML & CSS	Design web interfaces
+JavaScript	Frontend functionality
+React.js	Monitoring dashboard
+MySQL	E-commerce application database
+PostgreSQL	FailureDNA platform database
+pgvector	Store and search embeddings
+Scikit-learn	Anomaly detection
+Sentence Transformers	Generate failure embeddings
+LLM	Root cause analysis and code repair
+RAG	Retrieve historical failure knowledge
+OpenTelemetry	Distributed application tracing
+Grafana Loki	Log management
+WebSockets	Live dashboard updates
+Docker	Containerization and bug reproduction
+JUnit & Pytest	Automated testing
+Git & GitHub	Version control
+GitHub Actions	CI/CD automation
+Kubernetes	Advanced deployment, optional
+AWS	Cloud deployment, optional
